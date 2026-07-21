@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us — Verdant</title>
+<meta name="description" content="Verdant is the independent magazine for plant-powered living — food, health, culture and the planet, without the preaching. Here's our story.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%230B0F0C%22/><path d=%22M50 78C50 78 26 64 26 40C26 26 38 20 50 30C62 20 74 26 74 40C74 64 50 78 50 78Z%22 fill=%22%233FE424%22/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============ MASTHEAD ============ -->
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+      <span></span><span></span><span></span>
+    </button>
+
+    <a href="index.html" class="logo" aria-label="Verdant home">
+      <span class="logo__word">VERDANT</span>
+    </a>
+
+    <div class="masthead__actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search">
+        <svg viewBox="0 0 24 24" width="20" height="20"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" fill="none"/><line x1="21" y1="21" x2="16.2" y2="16.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <a href="index.html#newsletter" class="btn btn--primary">Subscribe</a>
+    </div>
+  </div>
+
+  <div class="search-panel" id="searchPanel">
+    <div class="wrap search-panel__inner">
+      <svg viewBox="0 0 24 24" width="20" height="20"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" fill="none"/><line x1="21" y1="21" x2="16.2" y2="16.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input type="search" placeholder="Search recipes, stories, topics…" aria-label="Search Verdant">
+      <button class="icon-btn" id="searchClose" aria-label="Close search">✕</button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MAIN NAV ============ -->
+<nav class="mainnav" id="mainnav" aria-label="Primary">
+  <div class="wrap mainnav__inner">
+    <ul class="mainnav__list">
+      <li><a href="index.html">Home</a></li>
+      <li class="has-dropdown">
+        <button class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+          Our Content
+          <svg class="chevron" viewBox="0 0 24 24" width="12" height="12"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <ul class="dropdown-menu">
+          <li><a href="index.html#recipes">Recipes</a></li>
+          <li><a href="index.html#health">Health</a></li>
+          <li><a href="index.html#environment">Environment</a></li>
+          <li><a href="index.html#culture">Culture</a></li>
+          <li><a href="index.html#culture">Ethical Living</a></li>
+          <li><a href="index.html#culture">Video</a></li>
+          <li><a href="#">Shop</a></li>
+        </ul>
+      </li>
+      <li><a href="team.html">The Team</a></li>
+      <li><a href="about.html" class="is-active">About Us</a></li>
+      <li><a href="index.html#contact">Contact Us</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hamburger slide-in menu (mobile only) -->
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-nav__close" id="mobileNavClose" aria-label="Close menu">
+    <svg viewBox="0 0 24 24" width="20" height="20"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  </button>
+  <span class="mobile-nav__brand">VERDANT</span>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li class="has-dropdown">
+      <button class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+        Our Content
+        <svg class="chevron" viewBox="0 0 24 24" width="14" height="14"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <ul class="dropdown-menu">
+        <li><a href="index.html#recipes">Recipes</a></li>
+        <li><a href="index.html#health">Health</a></li>
+        <li><a href="index.html#environment">Environment</a></li>
+        <li><a href="index.html#culture">Culture</a></li>
+        <li><a href="index.html#culture">Ethical Living</a></li>
+        <li><a href="index.html#culture">Video</a></li>
+        <li><a href="#">Shop</a></li>
+      </ul>
+    </li>
+    <li><a href="team.html">The Team</a></li>
+    <li><a href="about.html" class="is-active">About Us</a></li>
+    <li><a href="index.html#contact">Contact Us</a></li>
+  </ul>
+  <a href="index.html#newsletter" class="btn btn--primary btn--block">Subscribe</a>
+</div>
+<div class="mobile-nav__backdrop" id="mobileNavBackdrop"></div>
+
+<main id="main">
+
+  <!-- ============ ABOUT HERO ============ -->
+  <section class="page-hero wrap">
+    <span class="kicker">Our Story</span>
+    <h1 class="page-hero__headline">Why We Started Verdant</h1>
+    <p class="page-hero__dek">Plant-based media had a preachy problem. We started Verdant to fix it — sharp reporting, genuinely good recipes, and zero guilt trips.</p>
+  </section>
+
+  <!-- ============ STORY ============ -->
+  <section class="section wrap" id="story">
+    <div class="story-layout">
+      <div class="story-copy reveal">
+        <h2>From One Kitchen Table to a Newsroom</h2>
+        <p>Verdant began in 2021 as a weekly email from Elena Cruz's kitchen table in London — three recipes and a rant about food labelling, sent to forty friends. Eighteen months later, that list had grown to tens of thousands of subscribers who were tired of being talked down to.</p>
+        <p>We built Verdant on a simple bet: that plant-based living deserves the same editorial rigour as any other beat — real reporting, tested recipes, and writers who know their subject cold — without the moralising that turns so many people off before they've even started.</p>
+        <p>Today we're a small, independent newsroom covering food, health, environment and culture for anyone curious about eating better — whether they're vegan, vegan-curious, or just here for the tacos.</p>
+      </div>
+      <aside class="story-quote reveal">
+        <span class="story-quote__mark">&ldquo;</span>
+        <p>We wanted a magazine that respected its readers enough to just make the case well — and let them decide.</p>
+        <cite>Elena Cruz, Founder &amp; Publisher</cite>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ VALUES ============ -->
+  <section class="section section--tint" id="values">
+    <div class="wrap">
+      <div class="section-label"><h2>What We Stand For</h2></div>
+      <div class="values-grid">
+        <article class="value-card reveal">
+          <span class="icon-badge"><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="2" fill="none"/><path d="M20 20l-4.8-4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+          <h3>Rigour Over Hype</h3>
+          <p>Every health claim is checked against the research, and every recipe is tested at least three times before it runs.</p>
+        </article>
+        <article class="value-card reveal">
+          <span class="icon-badge"><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="14" r="6.5" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M9 3.5v4M12 3.5v4M15 3.5v4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg></span>
+          <h3>Taste First</h3>
+          <p>If a recipe doesn't taste incredible, it doesn't run. "Good for you" is never an excuse for "just okay."</p>
+        </article>
+        <article class="value-card reveal">
+          <span class="icon-badge"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 21s-7-4.5-9.3-9.3C1.2 8.4 3 5 6.5 5c2 0 3.5 1.2 4.5 2.8C12 6.2 13.5 5 15.5 5 19 5 20.8 8.4 21.3 11.7 19 16.5 12 21 12 21z" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg></span>
+          <h3>No Guilt Trips</h3>
+          <p>We make the case for plant-based living by making it appealing — not by making readers feel bad for where they're starting from.</p>
+        </article>
+        <article class="value-card reveal">
+          <span class="icon-badge"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6z" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <h3>Radical Transparency</h3>
+          <p>Sponsored content is always labelled, affiliate links are always disclosed, and corrections are always public.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section class="section" id="stats">
+    <div class="wrap">
+      <div class="stats-row reveal">
+        <div class="stat-item">
+          <div class="stat-item__num">2021</div>
+          <div class="stat-item__label">Founded</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-item__num">500K+</div>
+          <div class="stat-item__label">Monthly Readers</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-item__num">180+</div>
+          <div class="stat-item__label">Recipes Published</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-item__num">12</div>
+          <div class="stat-item__label">Countries We Write From</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MEET THE TEAM CTA ============ -->
+  <section class="cta-band" id="team-cta">
+    <div class="wrap reveal">
+      <h2>Curious who's behind<br>the byline?</h2>
+      <p>Meet the writers, editors and producers making Verdant every week.</p>
+      <a href="team.html" class="btn btn--primary">Meet the Team</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer__wordmark">VERDANT</div>
+  <div class="wrap footer__grid">
+    <div class="footer__about">
+      <p>Verdant is the independent magazine for plant-powered living — food, health, culture and the planet, without the preaching.</p>
+      <div class="social-row">
+        <a href="#" aria-label="Instagram" class="icon-circle"><svg viewBox="0 0 24 24" width="16" height="16"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2" fill="none"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2" fill="none"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg></a>
+        <a href="#" aria-label="TikTok" class="icon-circle"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M14 4v10.5a3.5 3.5 0 1 1-3-3.46V8a6 6 0 1 0 6 6V9.5a6 6 0 0 0 4-1.5V5a5 5 0 0 1-4-1z" fill="currentColor"/></svg></a>
+        <a href="#" aria-label="Pinterest" class="icon-circle"><svg viewBox="0 0 24 24" width="16" height="16"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" fill="none"/><path d="M9 18c1-3 1.5-5.5 1.5-5.5S10 11 10 9.8C10 8 11 7 12.3 7c1 0 1.7.7 1.7 1.9 0 1.2-.8 3-1.2 4.6-.3 1.3.6 2.4 1.9 2.4 2.3 0 3.9-2.9 3.9-6.4 0-2.7-1.9-4.7-5.3-4.7-3.9 0-6.2 2.9-6.2 5.9 0 1.2.4 2 1 2.7" stroke="currentColor" stroke-width="1.3" fill="none"/></svg></a>
+        <a href="#" aria-label="X" class="icon-circle"><svg viewBox="0 0 24 24" width="14" height="14"><path d="M3 3l18 18M21 3L3 21" stroke="currentColor" stroke-width="2"/></svg></a>
+      </div>
+    </div>
+
+    <nav class="footer__col" aria-label="Sections">
+      <h4>Sections</h4>
+      <ul>
+        <li><a href="index.html#recipes">Recipes</a></li>
+        <li><a href="index.html#health">Health</a></li>
+        <li><a href="index.html#environment">Environment</a></li>
+        <li><a href="index.html#culture">Culture</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer__col" aria-label="Company">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="team.html">The Team</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="#">Advertise With Us</a></li>
+        <li><a href="#">Press</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer__col" aria-label="Legal">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Use</a></li>
+        <li><a href="#">Cookie Policy</a></li>
+        <li><a href="#">Accessibility</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="wrap footer__bottom">
+    <p>© <span id="year">2026</span> Verdant Media. All rights reserved.</p>
+    <p>Designed for a plant-powered future 🌱</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

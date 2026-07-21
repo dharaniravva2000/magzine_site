@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Verdant — Plant-Powered Living</title>
+<meta name="description" content="Verdant is the independent magazine for plant-powered living — food, health, culture and the planet, without the preaching.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%230B0F0C%22/><path d=%22M50 78C50 78 26 64 26 40C26 26 38 20 50 30C62 20 74 26 74 40C74 64 50 78 50 78Z%22 fill=%22%233FE424%22/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============ MASTHEAD ============ -->
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+      <span></span><span></span><span></span>
+    </button>
+
+    <a href="index.html" class="logo" aria-label="Verdant home">
+      <span class="logo__word">VERDANT</span>
+    </a>
+
+    <div class="masthead__actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search">
+        <svg viewBox="0 0 24 24" width="20" height="20"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" fill="none"/><line x1="21" y1="21" x2="16.2" y2="16.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <a href="#newsletter" class="btn btn--primary">Subscribe</a>
+    </div>
+  </div>
+
+  <div class="search-panel" id="searchPanel">
+    <div class="wrap search-panel__inner">
+      <svg viewBox="0 0 24 24" width="20" height="20"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" fill="none"/><line x1="21" y1="21" x2="16.2" y2="16.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input type="search" placeholder="Search recipes, stories, topics…" aria-label="Search Verdant">
+      <button class="icon-btn" id="searchClose" aria-label="Close search">✕</button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MAIN NAV ============ -->
+<nav class="mainnav" id="mainnav" aria-label="Primary">
+  <div class="wrap mainnav__inner">
+    <ul class="mainnav__list">
+      <li><a href="index.html" class="is-active">Home</a></li>
+      <li class="has-dropdown">
+        <button class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+          Our Content
+          <svg class="chevron" viewBox="0 0 24 24" width="12" height="12"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <ul class="dropdown-menu">
+          <li><a href="#recipes">Recipes</a></li>
+          <li><a href="#health">Health</a></li>
+          <li><a href="#environment">Environment</a></li>
+          <li><a href="#culture">Culture</a></li>
+          <li><a href="#culture">Ethical Living</a></li>
+          <li><a href="#culture">Video</a></li>
+          <li><a href="#">Shop</a></li>
+        </ul>
+      </li>
+      <li><a href="team.html">The Team</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hamburger slide-in menu (mobile only) -->
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-nav__close" id="mobileNavClose" aria-label="Close menu">
+    <svg viewBox="0 0 24 24" width="20" height="20"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  </button>
+  <span class="mobile-nav__brand">VERDANT</span>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li class="has-dropdown">
+      <button class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+        Our Content
+        <svg class="chevron" viewBox="0 0 24 24" width="14" height="14"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <ul class="dropdown-menu">
+        <li><a href="#recipes">Recipes</a></li>
+        <li><a href="#health">Health</a></li>
+        <li><a href="#environment">Environment</a></li>
+        <li><a href="#culture">Culture</a></li>
+        <li><a href="#culture">Ethical Living</a></li>
+        <li><a href="#culture">Video</a></li>
+        <li><a href="#">Shop</a></li>
+      </ul>
+    </li>
+    <li><a href="team.html">The Team</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="#contact">Contact Us</a></li>
+  </ul>
+  <a href="#newsletter" class="btn btn--primary btn--block">Subscribe</a>
+</div>
+<div class="mobile-nav__backdrop" id="mobileNavBackdrop"></div>
+
+<main id="main">
+
+  <!-- ============ HERO: MAGAZINE COVER + GRID ============ -->
+  <section class="wrap" style="padding-top:28px;">
+    <div class="hero-grid">
+
+      <article class="hero-cover reveal">
+        <a href="#" class="photo hero-cover__art">
+          <img src="https://live.staticflickr.com/645/32354647256_3ac6b4c752_b.jpg" alt="Vertical farm greenhouse" loading="lazy">
+        </a>
+        <div class="hero-cover__top">
+          <div class="hero-cover__brand">VERDANT</div>
+          <div class="hero-cover__edition">The Climate Issue</div>
+        </div>
+        <div class="hero-cover__bottom">
+          <span class="kicker">Environment</span>
+          <h1 class="hero-cover__headline"><a href="#">Inside the Vertical Farms Feeding Cities Without a Drop of Pesticide</a></h1>
+          <p class="byline">By Amara Osei · 6 min read</p>
+        </div>
+      </article>
+
+      <article class="hero-tile reveal">
+        <a href="#" class="photo hero-tile__art">
+          <img src="https://cdn.stocksnap.io/img-thumbs/960w/MPCLZSMZJB.jpg" alt="Tacos" loading="lazy">
+        </a>
+        <div class="hero-tile__body">
+          <h3><a href="#">Smoky Jackfruit Tacos That Even Meat-Eaters Ask For Seconds Of</a></h3>
+          <div class="tag-row"><span class="tag">Recipes</span><span class="tag">Vegan</span></div>
+        </div>
+      </article>
+
+      <article class="hero-tile reveal">
+        <a href="#" class="photo hero-tile__art">
+          <img src="https://cdn.stocksnap.io/img-thumbs/960w/TPI078T0IS.jpg" alt="Vitamin supplements" loading="lazy">
+        </a>
+        <div class="hero-tile__body">
+          <h3><a href="#">Why Doctors Are Rethinking B12: What Every Plant-Based Eater Should Know</a></h3>
+          <div class="tag-row"><span class="tag">Health</span><span class="tag">Wellness</span></div>
+        </div>
+      </article>
+
+      <article class="hero-tile reveal">
+        <a href="#" class="photo hero-tile__art">
+          <img src="https://live.staticflickr.com/6231/6231890399_5dffc6cb81_b.jpg" alt="Chef cooking in kitchen" loading="lazy">
+        </a>
+        <div class="hero-tile__body">
+          <h3><a href="#">The Chef Turning Michelin Menus Fully Plant-Based — On Purpose</a></h3>
+          <div class="tag-row"><span class="tag">Culture</span><span class="tag">Food</span></div>
+        </div>
+      </article>
+
+      <article class="hero-tile reveal">
+        <a href="#" class="photo hero-tile__art">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Vegan_Cheese_Happy_Cheese_Cashew_2.jpg" alt="Plant-based dairy alternative" loading="lazy">
+        </a>
+        <div class="hero-tile__body">
+          <h3><a href="#">Oat Milk Overtakes Dairy in UK Supermarket Sales for the First Time</a></h3>
+          <div class="tag-row"><span class="tag">News</span></div>
+        </div>
+      </article>
+
+      <article class="hero-tile reveal">
+        <a href="#" class="photo hero-tile__art">
+          <img src="https://cdn.stocksnap.io/img-thumbs/960w/IJ5FMCOR7O.jpg" alt="Morning yoga stretch" loading="lazy">
+        </a>
+        <div class="hero-tile__body">
+          <h3><a href="#">The 10-Minute Morning Routine Plant-Based Athletes Swear By</a></h3>
+          <div class="tag-row"><span class="tag">Wellness</span></div>
+        </div>
+      </article>
+
+      <article class="hero-tile reveal">
+        <a href="#" class="photo hero-tile__art">
+          <img src="https://pd.w.org/2023/04/873642d5edf1f8f79.21177621-1365x2048.jpg" alt="City travel street" loading="lazy">
+        </a>
+        <div class="hero-tile__body">
+          <h3><a href="#">Seven Vegan-Friendly Cities to Visit Before Everyone Else Discovers Them</a></h3>
+          <div class="tag-row"><span class="tag">Travel</span></div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ FEATURE BANNER 1 ============ -->
+  <a href="#" class="feature-banner reveal">
+    <span class="photo">
+      <img src="https://live.staticflickr.com/4850/46229046541_acd43e5a1c_b.jpg" alt="Aerial view of farm field" loading="lazy">
+    </span>
+    <div class="feature-banner__card">
+      <div class="tag-row" style="margin-top:0;"><span class="tag">Environment</span><span class="tag">Opinion</span></div>
+      <h2>Why Regenerative Farming Alone Won't Save the Planet, Say Scientists</h2>
+      <p>A new wave of research complicates the feel-good story sold by big brands — and points to what would actually move the needle.</p>
+    </div>
+  </a>
+
+  <!-- ============ RECIPES ============ -->
+  <section class="section" id="recipes">
+    <div class="wrap">
+      <div class="section-label">
+        <h2>Recipes</h2>
+        <a href="#" class="see-all">View all</a>
+      </div>
+      <div class="card-grid">
+        <article class="card reveal">
+          <a href="#" class="photo card__art">
+            <img src="https://live.staticflickr.com/3289/2936442899_d81ef71762_b.jpg" alt="Aubergine bowl" loading="lazy">
+          </a>
+          <h3><a href="#">Miso-Glazed Aubergine Bowls</a></h3>
+          <div class="tag-row"><span class="tag">Recipes</span><span class="tag">25 Min</span></div>
+        </article>
+        <article class="card reveal">
+          <a href="#" class="photo card__art">
+            <img src="https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL25zNTc3Ni1pbWFnZS1rd3Z5YjFiYi5qcGc.jpg" alt="Chocolate cake slice" loading="lazy">
+          </a>
+          <h3><a href="#">Chocolate-Avocado Mousse Cake</a></h3>
+          <div class="tag-row"><span class="tag">Recipes</span><span class="tag">40 Min</span></div>
+        </article>
+        <article class="card reveal">
+          <a href="#" class="photo card__art">
+            <img src="https://cdn.stocksnap.io/img-thumbs/960w/UPG7YS3LGW.jpg" alt="Corn tacos" loading="lazy">
+          </a>
+          <h3><a href="#">Charred Corn &amp; Black Bean Tacos</a></h3>
+          <div class="tag-row"><span class="tag">Recipes</span><span class="tag">20 Min</span></div>
+        </article>
+        <article class="card reveal">
+          <a href="#" class="photo card__art">
+            <img src="https://pd.w.org/2026/05/4026a16b2367360b3.88216451-2048x1891.jpeg" alt="Creamy pasta alfredo" loading="lazy">
+          </a>
+          <h3><a href="#">Creamy Cashew Alfredo</a></h3>
+          <div class="tag-row"><span class="tag">Recipes</span><span class="tag">30 Min</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HEALTH ============ -->
+  <section class="section section--tint" id="health">
+    <div class="wrap">
+      <div class="section-label">
+        <h2>Health &amp; Wellness</h2>
+        <a href="#" class="see-all">View all</a>
+      </div>
+      <div class="card-grid">
+        <article class="card reveal">
+          <a href="#" class="photo card__art">
+            <img src="https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZmY2Njg0LWltYWdlLWt3dngweWE1LmpwZw.jpg" alt="Green salad bowl" loading="lazy">
+          </a>
+          <h3><a href="#">New Study Links Plant-Based Diets to Lower Risk of Heart Disease</a></h3>
+          <div class="tag-row"><span class="tag">Health</span><span class="tag">Research</span></div>
+        </article>
+        <article class="card reveal">
+          <a href="#" class="photo card__art">
+            <img src="https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvYTAxOS1qYWt1YmstMDM1Ni1udXRzLWZydWl0MS5qcGc.jpg" alt="Protein bowl with nuts and fruit" loading="lazy">
+          </a>
+          <h3><a href="#">Registered Dietitians Debunk the Top 5 Protein Myths</a></h3>
+          <div class="tag-row"><span class="tag">Health</span><span class="tag">Nutrition</span></div>
+        </article>
+        <article class="card reveal">
+          <a href="#" class="photo card__art">
+            <img src="https://cdn.stocksnap.io/img-thumbs/960w/HWP9X99UM3.jpg" alt="Bowl of cashew nuts" loading="lazy">
+          </a>
+          <h3><a href="#">The Truth About Omega-3s on a Plant-Based Diet</a></h3>
+          <div class="tag-row"><span class="tag">Health</span><span class="tag">Nutrition</span></div>
+        </article>
+        <article class="card reveal">
+          <a href="#" class="photo card__art">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Amy%27s_lentil_vegetable_soup.jpg" alt="Lentil soup bowl" loading="lazy">
+          </a>
+          <h3><a href="#">Golden Turmeric Lentil Soup: A Dietitian's Anti-Inflammatory Favourite</a></h3>
+          <div class="tag-row"><span class="tag">Health</span><span class="tag">Recipes</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURE BANNER 2 (dark) ============ -->
+  <a href="#" class="feature-banner feature-banner--dark reveal">
+    <span class="photo">
+      <img src="https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg1OTE1My1pbWFnZS1rd3lwNTcydy5qcGc.jpg" alt="Moody restaurant interior" loading="lazy">
+    </span>
+    <div class="feature-banner__card">
+      <div class="tag-row" style="margin-top:0;"><span class="tag tag--on-dark">Opinion</span></div>
+      <h2>Stop Calling It a "Diet." It's a Value System.</h2>
+      <p>Why the language we use around plant-based eating keeps failing it — and what we should say instead.</p>
+    </div>
+  </a>
+
+  <!-- ============ ENVIRONMENT ============ -->
+  <section class="section" id="environment">
+    <div class="wrap">
+      <div class="section-label">
+        <h2>Environment</h2>
+        <a href="#" class="see-all">View all</a>
+      </div>
+      <div class="card-grid">
+        <article class="card reveal">
+          <a href="#" class="photo card__art">
+            <img src="https://live.staticflickr.com/4454/36637677883_b00a66a4be_b.jpg" alt="Aerial farm field" loading="lazy">
+          </a>
+          <h3><a href="#">Vertical Farms Cut Water Use by 95% — But Can They Scale?</a></h3>
+          <div class="tag-row"><span class="tag">Environment</span></div>
+        </article>
+        <article class="card reveal">
+          <a href="#" class="photo card__art">
+            <img src="https://live.staticflickr.com/7599/27358271160_53c0262162_b.jpg" alt="Factory farm animals" loading="lazy">
+          </a>
+          <h3><a href="#">Inside the Fight to Ban Factory Farming in the EU by 2030</a></h3>
+          <div class="tag-row"><span class="tag">Environment</span><span class="tag">Policy</span></div>
+        </article>
+        <article class="card reveal">
+          <a href="#" class="photo card__art">
+            <img src="https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA1L3B4NzcxMjU1LWltYWdlLWt3dnhlODl2LmpwZw.jpg" alt="Leather texture" loading="lazy">
+          </a>
+          <h3><a href="#">The Hidden Cost of "Ethical" Leather Alternatives</a></h3>
+          <div class="tag-row"><span class="tag">Ethical Living</span></div>
+        </article>
+        <article class="card reveal">
+          <a href="#" class="photo card__art">
+            <img src="https://cdn.stocksnap.io/img-thumbs/960w/B1B462ED3D.jpg" alt="Airplane at airport" loading="lazy">
+          </a>
+          <h3><a href="#">Major Airline to Trial Fully Plant-Based Long-Haul Menu</a></h3>
+          <div class="tag-row"><span class="tag">News</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CULTURE / EDITORIAL INDEX ============ -->
+  <section class="section section--tint" id="culture">
+    <div class="wrap">
+      <div class="index-banner">More From Verdant</div>
+      <div class="index-grid">
+
+        <article class="idx-card idx-card--wide reveal">
+          <a href="#" class="photo card__art">
+            <img src="https://live.staticflickr.com/4223/34599693350_b5d680034e_b.jpg" alt="Food hall market" loading="lazy">
+          </a>
+          <h3><a href="#">Inside London's First All-Vegan Food Hall</a></h3>
+          <div class="tag-row"><span class="tag">Culture</span></div>
+        </article>
+
+        <article class="idx-card reveal">
+          <a href="#" class="photo card__art">
+            <img src="https://cdn.stocksnap.io/img-thumbs/960w/2S9UCLX4CZ.jpg" alt="Friends at a supper club dinner" loading="lazy">
+          </a>
+          <h3><a href="#">The Rise of the Vegan Supper Club: Dinner as Activism</a></h3>
+          <div class="tag-row"><span class="tag">Culture</span></div>
+        </article>
+
+        <article class="idx-card reveal">
+          <a href="#" class="photo card__art">
+            <img src="https://live.staticflickr.com/65535/49174901528_6c8cfa013f_b.jpg" alt="Wardrobe of clothes" loading="lazy">
+          </a>
+          <h3><a href="#">How to Build a Capsule Vegan Wardrobe That Actually Lasts</a></h3>
+          <div class="tag-row"><span class="tag">Lifestyle</span></div>
+        </article>
+
+        <article class="idx-card reveal">
+          <a href="#" class="photo card__art">
+            <img src="https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTExL2ZsNDg5ODEyMDkxODMtaW1hZ2UuanBn.jpg" alt="Plastic recycling sorting facility" loading="lazy">
+          </a>
+          <h3><a href="#">We Need to Talk About Greenwashing in "Plant-Based" Marketing</a></h3>
+          <div class="tag-row"><span class="tag">Opinion</span></div>
+        </article>
+
+        <article class="idx-card reveal">
+          <a href="#" class="photo card__art">
+            <img src="https://live.staticflickr.com/26/44514349_ef4b0bb771_b.jpg" alt="Weeknight dinner plate" loading="lazy">
+          </a>
+          <h3><a href="#">Five Weeknight Dinners Under 30 Minutes</a></h3>
+          <div class="tag-row"><span class="tag">Recipes</span></div>
+        </article>
+
+        <article class="idx-card reveal">
+          <a href="#" class="photo card__art" style="position:relative;">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Vegan_Cheese_Happy_Cheese_Cashew_1.jpg" alt="Oat milk production" loading="lazy">
+            <span class="play-btn"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M8 5v14l11-7z" fill="#0B0F0C"/></svg></span>
+            <span class="video-time">1:02</span>
+          </a>
+          <h3><a href="#">60 Seconds: How Oat Milk Is Actually Made</a></h3>
+          <div class="tag-row"><span class="tag">Video</span></div>
+        </article>
+
+        <article class="idx-card reveal">
+          <a href="#" class="photo card__art" style="position:relative;">
+            <img src="https://live.staticflickr.com/7895/47525759081_63c040479f_b.jpg" alt="Plant-based burger" loading="lazy">
+            <span class="play-btn"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M8 5v14l11-7z" fill="#0B0F0C"/></svg></span>
+            <span class="video-time">8:45</span>
+          </a>
+          <h3><a href="#">We Tried Every Plant-Based Burger at the Supermarket</a></h3>
+          <div class="tag-row"><span class="tag">Video</span></div>
+        </article>
+
+        <article class="idx-card reveal">
+          <a href="#" class="photo card__art" style="position:relative;">
+            <img src="https://live.staticflickr.com/3786/10637561213_e997f3ec8d_b.jpg" alt="Farm tractor in field" loading="lazy">
+            <span class="play-btn"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M8 5v14l11-7z" fill="#0B0F0C"/></svg></span>
+            <span class="video-time">12:10</span>
+          </a>
+          <h3><a href="#">A Day on a Regenerative Vegan Farm</a></h3>
+          <div class="tag-row"><span class="tag">Video</span></div>
+        </article>
+
+        <article class="idx-card reveal">
+          <a href="#" class="photo card__art" style="position:relative;">
+            <img src="https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2ZydmVnZXRhYmxlc19mYXJtZXJfc19tYXJrZXRfMC1pbWFnZS1reWJhZTBsdy5qcGc.jpg" alt="Farmers market vegetables" loading="lazy">
+            <span class="play-btn"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M8 5v14l11-7z" fill="#0B0F0C"/></svg></span>
+            <span class="video-time">6:30</span>
+          </a>
+          <h3><a href="#">5 Vegan Chefs, 1 Ingredient: Beetroot</a></h3>
+          <div class="tag-row"><span class="tag">Video</span></div>
+        </article>
+
+      </div>
+      <div class="section-footer">
+        <a href="#" class="see-all">See all stories</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NEWSLETTER ============ -->
+  <section class="newsletter-band" id="newsletter">
+    <div class="wrap reveal">
+      <h2>Stay rooted. Get our best stories, weekly.</h2>
+      <p>Recipes, research and reporting on plant-powered living — every Thursday, no spam.</p>
+      <form class="newsletter-band__form" data-newsletter>
+        <input type="email" required placeholder="jamie@example.com" aria-label="Email address">
+        <button type="submit" class="btn btn--primary">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section" id="contact">
+    <div class="wrap contact-simple">
+      <div class="section-label" style="border:none; padding-bottom:0;">
+        <h2>Contact Us</h2>
+      </div>
+      <div class="contact-simple__card reveal">
+        <p class="contact-simple__intro">Story tip, feedback, or just want to say hello? Send us a message and we'll get back to you within 2 business days.</p>
+        <form data-contact-form novalidate>
+          <div class="form-field">
+            <label for="c-name">Full Name</label>
+            <input type="text" id="c-name" name="name" required autocomplete="name" placeholder="Jamie Rivera">
+          </div>
+          <div class="form-field">
+            <label for="c-email">Email Address</label>
+            <input type="email" id="c-email" name="email" required autocomplete="email" placeholder="jamie@example.com">
+          </div>
+          <div class="form-field">
+            <label for="c-message">Message</label>
+            <textarea id="c-message" name="message" required placeholder="Tell us a little about what you'd like to talk about…"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary">Send Message</button>
+        </form>
+        <p class="form-note">Or email us directly at <a href="mailto:hello@verdant.mag">hello@verdant.mag</a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer__wordmark">VERDANT</div>
+  <div class="wrap footer__grid">
+    <div class="footer__about">
+      <p>Verdant is the independent magazine for plant-powered living — food, health, culture and the planet, without the preaching.</p>
+      <div class="social-row">
+        <a href="#" aria-label="Instagram" class="icon-circle"><svg viewBox="0 0 24 24" width="16" height="16"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2" fill="none"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2" fill="none"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg></a>
+        <a href="#" aria-label="TikTok" class="icon-circle"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M14 4v10.5a3.5 3.5 0 1 1-3-3.46V8a6 6 0 1 0 6 6V9.5a6 6 0 0 0 4-1.5V5a5 5 0 0 1-4-1z" fill="currentColor"/></svg></a>
+        <a href="#" aria-label="Pinterest" class="icon-circle"><svg viewBox="0 0 24 24" width="16" height="16"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" fill="none"/><path d="M9 18c1-3 1.5-5.5 1.5-5.5S10 11 10 9.8C10 8 11 7 12.3 7c1 0 1.7.7 1.7 1.9 0 1.2-.8 3-1.2 4.6-.3 1.3.6 2.4 1.9 2.4 2.3 0 3.9-2.9 3.9-6.4 0-2.7-1.9-4.7-5.3-4.7-3.9 0-6.2 2.9-6.2 5.9 0 1.2.4 2 1 2.7" stroke="currentColor" stroke-width="1.3" fill="none"/></svg></a>
+        <a href="#" aria-label="X" class="icon-circle"><svg viewBox="0 0 24 24" width="14" height="14"><path d="M3 3l18 18M21 3L3 21" stroke="currentColor" stroke-width="2"/></svg></a>
+      </div>
+    </div>
+
+    <nav class="footer__col" aria-label="Sections">
+      <h4>Sections</h4>
+      <ul>
+        <li><a href="#recipes">Recipes</a></li>
+        <li><a href="#health">Health</a></li>
+        <li><a href="#environment">Environment</a></li>
+        <li><a href="#culture">Culture</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer__col" aria-label="Company">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="team.html">The Team</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#">Advertise With Us</a></li>
+        <li><a href="#">Press</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer__col" aria-label="Legal">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Use</a></li>
+        <li><a href="#">Cookie Policy</a></li>
+        <li><a href="#">Accessibility</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="wrap footer__bottom">
+    <p>© <span id="year">2026</span> Verdant Media. All rights reserved.</p>
+    <p>Designed for a plant-powered future 🌱</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
